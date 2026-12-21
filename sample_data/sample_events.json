@@ -1,0 +1,4 @@
+{
+ "description":"Fictional examples for reading the schema only. Never imported into the dashboard.",
+ "events":[{"camera_id":1,"camera_name":"Demo · City walk","event_type":"person","object_class":"person","confidence":0.81,"person_count":2,"created_at":"2025-01-01 10:30:00"},{"camera_id":1,"camera_name":"Demo · City walk","event_type":"motion","object_class":"motion","confidence":null,"person_count":2,"created_at":"2025-01-01 10:30:01"}]
+}
